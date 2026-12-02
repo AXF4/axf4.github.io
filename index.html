@@ -1,1 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- 상단 헤더 -->
+    <header class="site-header">
+      <h1 class="site-title"><a href="?">FRAGMENTS</a></h1>
+      <p class="site-desc">나의 개소리</p>
+    </header>
 
+    <!-- 상단 네비게이션 -->
+    <nav class="nav-bar" aria-label="Episode navigation">
+      <button id="btn-first-top" title="첫 번째 글">|&lt;</button>
+      <button id="btn-prev-top" title="이전 글">&lt; Prev</button>
+      <button id="btn-random-top" title="무작위 글">Random</button>
+      <button id="btn-next-top" title="다음 글">Next &gt;</button>
+      <button id="btn-last-top" title="최신 글">&gt;|</button>
+    </nav>
+
+    <!-- 메인 에피소드 박스 -->
+    <main id="episode-box" class="episode-box">
+      <div class="episode-meta">
+        <span id="ep-number">#000</span>
+        <span id="ep-date">0000-00-00</span>
+      </div>
+      <h2 id="ep-title" class="episode-title">불러오는 중...</h2>
+      <div id="ep-content" class="episode-content"></div>
+
+      <!-- xkcd 스타일 마우스 오버 / 클릭 사족 영역 -->
+      <div class="alt-hint" id="alt-hint">
+        [본문에 마우스를 올리거나 여기를 클릭하면 사족이 보입니다]
+      </div>
+      <div class="alt-box hidden" id="alt-box"></div>
+    </main>
+
+    <!-- 하단 네비게이션 -->
+    <nav class="nav-bar" aria-label="Episode navigation">
+      <button id="btn-first-bot">|&lt;</button>
+      <button id="btn-prev-bot">&lt; Prev</button>
+      <button id="btn-random-bot">Random</button>
+      <button id="btn-next-bot">Next &gt;</button>
+      <button id="btn-last-bot">&gt;|</button>
+    </nav>
+
+    <!-- 퍼머링크 & 전체 목록 토글 -->
+    <footer class="site-footer">
+      <div class="permalink">
+        Permanent link to this episode: <a id="ep-permalink" href="#">#</a>
+      </div>
+      <div class="archive-toggle-wrap">
+        <button id="btn-toggle-archive" class="archive-btn">전체 목록 보기 (Archive)</button>
+      </div>
+      <ul id="archive-list" class="archive-list hidden"></ul>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
