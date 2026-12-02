@@ -198,3 +198,17 @@ body {
 .archive-list a:hover {
   text-decoration: underline;
 }
+
+/* 첨부 이미지 스타일 */
+.episode-image-wrap {
+  margin: 16px 0 22px 0;
+  text-align: center;
+}
+
+.episode-image-wrap img {
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid var(--border-color);
+  display: block;
+  margin: 0 auto;
+}
