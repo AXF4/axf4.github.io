@@ -36,6 +36,17 @@ function renderEpisode(index) {
   document.getElementById("ep-number").textContent = `#${String(ep.id).padStart(3, "0")}`;
   document.getElementById("ep-date").textContent = ep.date;
   document.getElementById("ep-title").textContent = ep.title;
+  // [추가] 이미지 렌더링 처리
+  const imgWrap = document.getElementById("ep-image-wrap");
+  const imgEl = document.getElementById("ep-image");
+  if (ep.image) {
+    imgEl.src = ep.image;
+    imgEl.title = ep.alt || ""; // 이미지에 마우스를 올려도 사족이 뜸
+    imgWrap.classList.remove("hidden");
+  } else {
+    imgEl.src = "";
+    imgWrap.classList.add("hidden");
+  }
 
   const contentEl = document.getElementById("ep-content");
   contentEl.textContent = ep.content;
